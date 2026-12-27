@@ -1,0 +1,6 @@
+name="comparador-viviendas-api"
+main="src/index.ts"
+compatibility_date="2026-12-27"
+[vars]
+APP_ORIGIN="https://TU-PROYECTO.pages.dev"
+# Ejecutar: npx wrangler secret put DATABASE_URL
